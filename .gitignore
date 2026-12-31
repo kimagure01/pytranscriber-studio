@@ -1,0 +1,32 @@
+# Python 暫存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 使用者機密設定（含 Gemini API Key 與 YouTube Cookie）
+config.json
+cookies.txt
+*.cookies.txt
+
+# 轉錄輸出與暫存檔
+output/
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.webm
+*.srt
+*.vtt
+*.ass
+*.lrc
+!tests/fixtures/*
+
+# IDE / 系統檔
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
